@@ -1,0 +1,1 @@
+- https://www.skool.com/kubecraftlight/classroom/b6ab6b51?md=5aeaeec4be1b406982bd355cf187328f
